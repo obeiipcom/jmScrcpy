@@ -50,7 +50,7 @@
         "reason": "$string:keep_background_running_reason",
         "usedScene": {
           "abilities": [
-            "AudioCaptureAbility"
+            "EntryAbility"
           ],
           "when": "always"
         }
