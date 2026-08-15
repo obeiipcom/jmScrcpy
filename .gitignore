@@ -1,0 +1,9 @@
+# 构建产物与缓存
+entry/build/
+entry/.cxx/
+.hvigor/
+oh_modules/
+node_modules/
+.idea/
+.DS_Store
+*.hap

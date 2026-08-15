@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "建木投屏音频采集服务模块"
+    },
+    {
+      "name": "entry_desc",
+      "value": "建木投屏音频采集服务"
+    },
+    {
+      "name": "entry_label",
+      "value": "jmScrcpy"
+    },
+    {
+      "name": "keep_background_running_reason",
+      "value": "用于投屏时持续采集手机系统音频"
+    }
+  ]
+}
