@@ -2,7 +2,7 @@
 
 鸿蒙（HarmonyOS NEXT）**系统内录音频采集服务**：基于**华为官方 Media Kit**（`@ohos.multimedia.media`，HarmonyOS 多媒体服务）的 **`OH_AVScreenCapture` C API**（`innerCapInfo` 内录音源）采集手机系统播放的音频（PCM），经 TCP 推流到电脑端。
 
-本组件是「[建木手机投屏](https://touping.obeiip.com)」（jmScrcpy，鸿蒙远程真机投屏工具）的手机端配套组件。桌面端投屏时，通过 hdc 自动安装本服务到手机并拉起，实现"手机声音同步到电脑播放"。
+本组件是「[建木手机投屏](https://obeiip.cn)」（jmScrcpy，鸿蒙远程真机投屏工具）的手机端配套组件。桌面端投屏时，通过 hdc 自动安装本服务到手机并拉起，实现"手机声音同步到电脑播放"。
 
 ## 特性
 
@@ -78,4 +78,4 @@
 
 商业许可请联系：choger@qq.com
 
-本组件是「建木手机投屏」（jmScrcpy）的配套组件，完整投屏方案（视频流、反控、控件树、音频同步、授权）见官网 <https://touping.obeiip.com>。
+本组件是「建木手机投屏」（jmScrcpy）的配套组件，完整投屏方案（视频流、反控、控件树、音频同步、授权）见官网 <https://obeiip.cn>。
